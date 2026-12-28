@@ -1,0 +1,9 @@
+torch>=2.3
+saga-activation>=0.2.0
+numpy
+scipy
+scikit-learn>=1.1
+pandas
+matplotlib
+pillow
+tqdm

@@ -1,0 +1,11 @@
+# Environment of the study (cluster, Python 3.12.3). Level 3 only.
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.5.2
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==12.3.0
+tqdm==4.70.1
+saga-activation==0.2.0

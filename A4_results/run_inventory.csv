@@ -1,0 +1,17 @@
+regime,arm,runs_found,runs_expected
+clean,au_relu,15,15
+clean,au_frelu,15,15
+clean,au_saga,15,15
+clean,au_saga_k1,15,15
+clean,relu,15,15
+clean,frelu,15,15
+clean,saga,15,15
+clean,saga_k1,15,15
+mild,au_relu,15,15
+mild,au_frelu,15,15
+mild,au_saga,15,15
+mild,au_saga_k1,15,15
+mild,relu,15,15
+mild,frelu,15,15
+mild,saga,15,15
+mild,saga_k1,15,15

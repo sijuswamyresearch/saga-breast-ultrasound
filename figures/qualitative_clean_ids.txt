@@ -1,0 +1,4 @@
+0	benign_id_107	1
+1	benign_id_408	1
+2	malignant_id_45	2
+3	malignant_id_122	2

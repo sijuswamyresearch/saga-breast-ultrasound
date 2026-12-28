@@ -1,0 +1,59 @@
+{
+ "S1": {
+  "rule": "AU-SAGA minus AU-FReLU, E1 95% interval includes zero in both regimes",
+  "clean": true,
+  "mild": true,
+  "verdict": "replicated"
+ },
+ "S2": {
+  "rule": "clean interval of AU-SAGA minus AU-ReLU includes zero AND mild interval excludes zero on the positive side",
+  "clean_includes_zero": false,
+  "mild_positive_excluding_zero": false,
+  "verdict": "not replicated"
+ },
+ "S4": {
+  "rule": "GEA-mid beats Sobel and random on all 12 comparisons (3 measures x seg/cls x 2 controls) in both regimes, lower 95% bound above zero, blur baseline",
+  "n_comparisons": 24,
+  "n_beaten": 24,
+  "failed": [],
+  "verdict": "replicated"
+ },
+ "S5": {
+  "rule": "full-layer GEA, segmentation task, final-step mean Spearman < 0.3 in both regimes (classification reported beside)",
+  "seg": {
+   "clean": 0.1247987284635504,
+   "mild": 0.13573173121031787
+  },
+  "cls": {
+   "clean": 0.15258334428071976,
+   "mild": 0.11846758764651084
+  },
+  "verdict": "replicated"
+ },
+ "Q2_ag_model_dependence_seg": {
+  "clean": 0.05105603416450321,
+  "mild": 0.022004671513827304
+ },
+ "S3": {
+  "rule": "every shallow (stride<=2) SAGA layer has run-averaged gate mean in [0.80,0.95] and gate SD < 0.1, in both regimes",
+  "n_layers": 16,
+  "n_ok": 14,
+  "failed": [
+   {
+    "regime": "clean",
+    "layer": "up4.conv.act2",
+    "mean": 0.8093323230743408,
+    "sd": 0.20703537861506144,
+    "ok": false
+   },
+   {
+    "regime": "mild",
+    "layer": "up4.conv.act2",
+    "mean": 0.8055841406186421,
+    "sd": 0.21262612342834472,
+    "ok": false
+   }
+  ],
+  "verdict": "not replicated"
+ }
+}

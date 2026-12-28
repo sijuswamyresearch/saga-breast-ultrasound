@@ -1,0 +1,118 @@
+{
+ "F1": {
+  "unet_clean": {
+   "n": 12,
+   "n_beaten": 12,
+   "valid": true
+  },
+  "unet_mild": {
+   "n": 12,
+   "n_beaten": 12,
+   "valid": true
+  },
+  "au_clean": {
+   "n": 12,
+   "n_beaten": 12,
+   "valid": true
+  },
+  "au_mild": {
+   "n": 12,
+   "n_beaten": 11,
+   "valid": false
+  }
+ },
+ "F2": {
+  "unet": {
+   "final_step_spearman": {
+    "unet_clean": -0.15899709007806243,
+    "unet_mild": -0.15522434082296155
+   },
+   "passes": true
+  },
+  "au": {
+   "final_step_spearman": {
+    "au_clean": -0.11485609712286124,
+    "au_mild": -0.11229698200865333
+   },
+   "passes": true
+  }
+ },
+ "F4": {
+  "unet": {
+   "n": 32,
+   "counts": {
+    "inconclusive": 24,
+    "equivalent": 4,
+    "EA better": 3,
+    "other better": 1
+   },
+   "share_equivalent_or_ea_better": 0.21875,
+   "supported": false
+  },
+  "au": {
+   "n": 32,
+   "counts": {
+    "inconclusive": 27,
+    "equivalent": 3,
+    "EA better": 1,
+    "other better": 1
+   },
+   "share_equivalent_or_ea_better": 0.125,
+   "supported": false
+  }
+ },
+ "F3": {
+  "unet": {
+   "n": 24,
+   "counts": {
+    "other better": 8,
+    "EA better": 8,
+    "EA non-inferior": 4,
+    "inconclusive": 4
+   }
+  },
+  "au": {
+   "n": 24,
+   "counts": {
+    "EA better": 9,
+    "other better": 8,
+    "inconclusive": 6,
+    "EA non-inferior": 1
+   }
+  }
+ },
+ "F5": {
+  "unet_clean": {
+   "k_above_zero": 6,
+   "informative": true,
+   "vs_saga_verdict": [
+    "inconclusive"
+   ]
+  },
+  "unet_mild": {
+   "k_above_zero": 6,
+   "informative": true,
+   "vs_saga_verdict": [
+    "inconclusive"
+   ]
+  },
+  "au_clean": {
+   "k_above_zero": 6,
+   "informative": true,
+   "vs_saga_verdict": [
+    "inconclusive"
+   ]
+  },
+  "au_mild": {
+   "k_above_zero": 6,
+   "informative": true,
+   "vs_saga_verdict": [
+    "inconclusive"
+   ]
+  }
+ },
+ "summary": {
+  "claim_supported": false,
+  "rule": "A4.6.4: F1 valid, F2 passes, F5 informative in all four sets, F4 supported in both architectures"
+ }
+}

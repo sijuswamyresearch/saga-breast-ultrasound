@@ -1,0 +1,17 @@
+cell,dataset,arch,regime,task,variant,final_step_mean_spearman,n_runs,passes_lt_0p3
+busi_unet_clean,busi,unet,clean,seg,gate_max,0.2650011139611403,15,True
+busi_unet_clean,busi,unet,clean,cls,gate_max,0.12703896812810045,15,True
+busi_unet_mild,busi,unet,mild,seg,gate_max,0.29740053002412115,15,True
+busi_unet_mild,busi,unet,mild,cls,gate_max,0.1797808542123271,15,True
+busi_au_clean,busi,au,clean,seg,gate_max,0.39935874229090085,15,False
+busi_au_clean,busi,au,clean,cls,gate_max,0.362851188538803,15,False
+busi_au_mild,busi,au,mild,seg,gate_max,0.36325896663798224,15,False
+busi_au_mild,busi,au,mild,cls,gate_max,0.31461205236199835,15,False
+bra_unet_clean,bra,unet,clean,seg,gate_max,0.27421454605129025,15,True
+bra_unet_clean,bra,unet,clean,cls,gate_max,0.29537823365794286,15,True
+bra_unet_mild,bra,unet,mild,seg,gate_max,0.27322509802050055,15,True
+bra_unet_mild,bra,unet,mild,cls,gate_max,0.2901891133023632,15,True
+bra_au_clean,bra,au,clean,seg,gate_max,0.3744478777050972,15,False
+bra_au_clean,bra,au,clean,cls,gate_max,0.41175327019559016,15,False
+bra_au_mild,bra,au,mild,seg,gate_max,0.35858459501630724,15,False
+bra_au_mild,bra,au,mild,cls,gate_max,0.40579801050739156,15,False

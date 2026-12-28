@@ -1,0 +1,6 @@
+# Level 1 (tables, number checks, figures from result files)
+numpy
+pandas
+scipy
+matplotlib
+pillow

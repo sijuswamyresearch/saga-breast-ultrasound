@@ -1,0 +1,9 @@
+{
+ "gea_mid": 0.38506287957345087,
+ "gea_shallow": 0.384874058798359,
+ "gea": 0.3380159845815931,
+ "gea_deep": 0.26399828981843193,
+ "effect": 0.29898768700369116,
+ "gate_max": 0.32061718709220866,
+ "source": "server study/results/chosen_variant.json, rule argmax mean_task(mean_run(ins_auc - del_auc)) on validation images, blur baseline"
+}

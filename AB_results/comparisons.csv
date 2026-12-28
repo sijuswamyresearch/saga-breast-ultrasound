@@ -1,0 +1,385 @@
+set,arch,baseline,task,comparison,first,second,measure,n_images,n_seeds,mean_diff,lo95,hi95,category
+unet_clean,unet,blur,seg,QA_primary,gea_mid,abc,auroc,386,3,0.029063971140547925,0.015984950631256364,0.04390272628892519,first better
+unet_clean,unet,blur,seg,QA_primary,gea_mid,abc,pointing,386,3,-0.07599309153713299,-0.1226252158894646,-0.032793609671848134,second better
+unet_clean,unet,blur,seg,QA_primary,gea_mid,abc,mass_ratio,386,3,5.324253553203535,4.572609260919709,6.120722913378453,first better
+unet_clean,unet,blur,seg,QA_primary,gea_mid,abc,topk_iou,386,3,-0.06276806870879063,-0.11787752301835715,0.012581669093135022,inconclusive
+unet_clean,unet,blur,seg,QA_primary,gea_mid,abc,ins_gain,127,3,0.018223576863684993,0.0041869971813179195,0.0324262851700089,first better
+unet_clean,unet,blur,seg,QA_primary,gea_mid,abc,del_gain,127,3,-0.01046707992517729,-0.029223638550767043,0.007198182362671962,inconclusive
+unet_clean,unet,blur,seg,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.09667450192302388,0.060506462449995885,0.1423299612510421,first better
+unet_clean,unet,blur,seg,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.04145077720207254,-0.046632124352331605,0.14162348877374784,inconclusive
+unet_clean,unet,blur,seg,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,5.313209267058982,4.431715148348476,6.095832801829623,first better
+unet_clean,unet,blur,seg,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.043018248846984894,-0.024821612483896856,0.11307211601886503,inconclusive
+unet_clean,unet,blur,seg,QA_secondary,gea_mid,abc_effect,ins_gain,127,3,0.03361522320296196,0.016376669767491164,0.05389976552210926,first better
+unet_clean,unet,blur,seg,QA_secondary,gea_mid,abc_effect,del_gain,127,3,0.04867187254815277,0.0044196271540455296,0.10765823582773947,first better
+unet_clean,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.01777838897058606,0.007303827501932344,0.028522245748585737,first better
+unet_clean,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.019861830742659757,-0.010362694300518135,0.05181347150259067,first non-inferior
+unet_clean,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,19.4114782118059,17.04030253708716,21.811072264008978,first better
+unet_clean,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.19265681989842545,0.1587862128836739,0.23424081502589478,first better
+unet_clean,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,ins_gain,127,3,-0.0107416763334606,-0.030909058641339228,0.006031280115315197,inconclusive
+unet_clean,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,del_gain,127,3,0.05835330007192031,0.03051525343972163,0.0858396420189304,first better
+unet_clean,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.06761053078247595,0.030975508619166654,0.11977268404838953,first better
+unet_clean,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.11744386873920552,0.03367875647668394,0.22713730569948173,first better
+unet_clean,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,-0.011044286144552199,-0.42911589533547145,0.527524292854467,inconclusive
+unet_clean,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.10578631755577553,0.024008816544276675,0.2076767481943131,first better
+unet_clean,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,127,3,0.015391646339276964,0.004405740994637413,0.029179140145149725,first better
+unet_clean,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,127,3,0.05913895247333006,0.016644478330432665,0.11170887425395208,first better
+unet_clean,unet,blur,cls,QA_primary,gea_mid,abc,auroc,386,3,0.05036428726131531,0.029784731881012393,0.07130586242878537,first better
+unet_clean,unet,blur,cls,QA_primary,gea_mid,abc,pointing,386,3,-0.0069084628670120895,-0.0829231433506045,0.06649395509499137,inconclusive
+unet_clean,unet,blur,cls,QA_primary,gea_mid,abc,mass_ratio,386,3,1.7950483495164835,1.5151099738768836,2.090490837649126,first better
+unet_clean,unet,blur,cls,QA_primary,gea_mid,abc,topk_iou,386,3,-0.008352928495683542,-0.0259773270708231,0.009622778387435598,inconclusive
+unet_clean,unet,blur,cls,QA_primary,gea_mid,abc,ins_gain,150,3,0.023891715523269443,0.0008866064424316087,0.043032870726452926,first better
+unet_clean,unet,blur,cls,QA_primary,gea_mid,abc,del_gain,150,3,-0.007985191908147603,-0.04434840216487646,0.02456398599305086,inconclusive
+unet_clean,unet,blur,cls,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.038630133326100526,0.020048780225109645,0.05930863061176844,first better
+unet_clean,unet,blur,cls,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.06303972366148532,0.002569084628670122,0.11917098445595854,first better
+unet_clean,unet,blur,cls,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,1.7036179678744328,1.4529572801835673,1.970959235570638,first better
+unet_clean,unet,blur,cls,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.0012313932749167115,-0.020376741509902214,0.024483081134181756,inconclusive
+unet_clean,unet,blur,cls,QA_secondary,gea_mid,abc_effect,ins_gain,150,3,0.08827558446261619,0.06757472164266638,0.11141992974446879,first better
+unet_clean,unet,blur,cls,QA_secondary,gea_mid,abc_effect,del_gain,150,3,0.08013627823856141,0.04752319562621415,0.10862756895770627,first better
+unet_clean,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.07674449973481448,0.05497550190846405,0.10002378459102304,first better
+unet_clean,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,-0.06476683937823834,-0.14509930915371327,0.011226252158894647,inconclusive
+unet_clean,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,0.9277664341928186,0.8007710432013037,1.0537210075928203,first better
+unet_clean,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.021251616337839313,-0.012628190838898023,0.055882581752802474,first non-inferior
+unet_clean,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,ins_gain,150,3,-0.023585377981265386,-0.05188641410569349,0.005543633449408749,inconclusive
+unet_clean,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,del_gain,150,3,0.0037161758583452967,-0.04448188866892209,0.04985478283961603,inconclusive
+unet_clean,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,-0.011734153935214778,-0.03179005605265769,0.010040918371379206,inconclusive
+unet_clean,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.06994818652849741,0.018998272884283247,0.12176165803108809,first better
+unet_clean,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,-0.09143038164205058,-0.1871896680566124,0.02065238556196928,inconclusive
+unet_clean,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.009584321770600254,-0.007931047145243824,0.029189130467808428,first non-inferior
+unet_clean,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,150,3,0.06438386893934674,0.043271579682827,0.08572061610097685,first better
+unet_clean,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,150,3,0.08812147014670901,0.0676702756362243,0.11021429826505481,first better
+unet_clean,unet,mean,seg,QA_primary,gea_mid,abc,auroc,386,3,0.029063971140547925,0.015984950631256364,0.04390272628892519,first better
+unet_clean,unet,mean,seg,QA_primary,gea_mid,abc,pointing,386,3,-0.07599309153713299,-0.1226252158894646,-0.032793609671848134,second better
+unet_clean,unet,mean,seg,QA_primary,gea_mid,abc,mass_ratio,386,3,5.324253553203535,4.572609260919709,6.120722913378453,first better
+unet_clean,unet,mean,seg,QA_primary,gea_mid,abc,topk_iou,386,3,-0.06276806870879063,-0.11787752301835715,0.012581669093135022,inconclusive
+unet_clean,unet,mean,seg,QA_primary,gea_mid,abc,ins_gain,127,3,-0.03966942849004362,-0.07821737392231079,-0.0031633512828293715,second better
+unet_clean,unet,mean,seg,QA_primary,gea_mid,abc,del_gain,127,3,-0.019213533483621648,-0.04180213223331244,0.005202721915356892,inconclusive
+unet_clean,unet,mean,seg,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.09667450192302388,0.060506462449995885,0.1423299612510421,first better
+unet_clean,unet,mean,seg,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.04145077720207254,-0.046632124352331605,0.14162348877374784,inconclusive
+unet_clean,unet,mean,seg,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,5.313209267058982,4.431715148348476,6.095832801829623,first better
+unet_clean,unet,mean,seg,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.043018248846984894,-0.024821612483896856,0.11307211601886503,inconclusive
+unet_clean,unet,mean,seg,QA_secondary,gea_mid,abc_effect,ins_gain,127,3,0.06653468592429725,0.016957730870312594,0.1292358455666172,first better
+unet_clean,unet,mean,seg,QA_secondary,gea_mid,abc_effect,del_gain,127,3,0.04584422464093824,0.0069724508067421885,0.0961459274147086,first better
+unet_clean,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.01777838897058606,0.007303827501932344,0.028522245748585737,first better
+unet_clean,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.019861830742659757,-0.010362694300518135,0.05181347150259067,first non-inferior
+unet_clean,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,19.4114782118059,17.04030253708716,21.811072264008978,first better
+unet_clean,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.19265681989842545,0.1587862128836739,0.23424081502589478,first better
+unet_clean,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,ins_gain,127,3,-0.09090999279200561,-0.14312435703356982,-0.038238304882039026,second better
+unet_clean,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,del_gain,127,3,0.009942347354932718,-0.01088591156688732,0.027849485953961767,first non-inferior
+unet_clean,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.06761053078247595,0.030975508619166654,0.11977268404838953,first better
+unet_clean,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.11744386873920552,0.03367875647668394,0.22713730569948173,first better
+unet_clean,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,-0.011044286144552199,-0.42911589533547145,0.527524292854467,inconclusive
+unet_clean,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.10578631755577553,0.024008816544276675,0.2076767481943131,first better
+unet_clean,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,127,3,0.10620411441434087,0.050177413741434654,0.16452403613158406,first better
+unet_clean,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,127,3,0.06505775812455988,0.011647576534890836,0.12213169737960994,first better
+unet_clean,unet,mean,cls,QA_primary,gea_mid,abc,auroc,386,3,0.05036428726131531,0.029784731881012393,0.07130586242878537,first better
+unet_clean,unet,mean,cls,QA_primary,gea_mid,abc,pointing,386,3,-0.0069084628670120895,-0.0829231433506045,0.06649395509499137,inconclusive
+unet_clean,unet,mean,cls,QA_primary,gea_mid,abc,mass_ratio,386,3,1.7950483495164835,1.5151099738768836,2.090490837649126,first better
+unet_clean,unet,mean,cls,QA_primary,gea_mid,abc,topk_iou,386,3,-0.008352928495683542,-0.0259773270708231,0.009622778387435598,inconclusive
+unet_clean,unet,mean,cls,QA_primary,gea_mid,abc,ins_gain,150,3,-0.035743321321076826,-0.06308010194885236,-0.007969346169382337,second better
+unet_clean,unet,mean,cls,QA_primary,gea_mid,abc,del_gain,150,3,0.05752422421756718,0.03266117985877727,0.08242358545752033,first better
+unet_clean,unet,mean,cls,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.038630133326100526,0.020048780225109645,0.05930863061176844,first better
+unet_clean,unet,mean,cls,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.06303972366148532,0.002569084628670122,0.11917098445595854,first better
+unet_clean,unet,mean,cls,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,1.7036179678744328,1.4529572801835673,1.970959235570638,first better
+unet_clean,unet,mean,cls,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.0012313932749167115,-0.020376741509902214,0.024483081134181756,inconclusive
+unet_clean,unet,mean,cls,QA_secondary,gea_mid,abc_effect,ins_gain,150,3,-0.058502158969640734,-0.08489857634550167,-0.033322455597834456,second better
+unet_clean,unet,mean,cls,QA_secondary,gea_mid,abc_effect,del_gain,150,3,0.025269257177909215,-0.002869496329997976,0.05165156067183445,first non-inferior
+unet_clean,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.07674449973481448,0.05497550190846405,0.10002378459102304,first better
+unet_clean,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,-0.06476683937823834,-0.14509930915371327,0.011226252158894647,inconclusive
+unet_clean,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,0.9277664341928186,0.8007710432013037,1.0537210075928203,first better
+unet_clean,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.021251616337839313,-0.012628190838898023,0.055882581752802474,first non-inferior
+unet_clean,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,ins_gain,150,3,0.06541872159474425,0.0324455068781972,0.10073162512667475,first better
+unet_clean,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,del_gain,150,3,0.10382683635585838,0.06762151752909025,0.1422412039954215,first better
+unet_clean,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,-0.011734153935214778,-0.03179005605265769,0.010040918371379206,inconclusive
+unet_clean,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.06994818652849741,0.018998272884283247,0.12176165803108809,first better
+unet_clean,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,-0.09143038164205058,-0.1871896680566124,0.02065238556196928,inconclusive
+unet_clean,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.009584321770600254,-0.007931047145243824,0.029189130467808428,first non-inferior
+unet_clean,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,150,3,-0.022758837648563915,-0.047217972911273436,0.0014123308132919872,inconclusive
+unet_clean,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,150,3,-0.03225496703965797,-0.06517979588918388,-0.004530005620482078,second better
+unet_mild,unet,blur,seg,QA_primary,gea_mid,abc,auroc,386,3,0.01894951797255596,0.008373690873246372,0.03148665339111923,first better
+unet_mild,unet,blur,seg,QA_primary,gea_mid,abc,pointing,386,3,-0.07772020725388601,-0.17184801381692574,0.038860103626943004,inconclusive
+unet_mild,unet,blur,seg,QA_primary,gea_mid,abc,mass_ratio,386,3,5.24643470023513,4.530777030654923,5.999308286112706,first better
+unet_mild,unet,blur,seg,QA_primary,gea_mid,abc,topk_iou,386,3,-0.05815456398204885,-0.10973072376339073,0.00928317814761924,inconclusive
+unet_mild,unet,blur,seg,QA_primary,gea_mid,abc,ins_gain,126,3,0.016336008748680193,0.004822950531290009,0.028304851173408443,first better
+unet_mild,unet,blur,seg,QA_primary,gea_mid,abc,del_gain,126,3,-0.003671526573795489,-0.023903540045850807,0.015145473908288055,inconclusive
+unet_mild,unet,blur,seg,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.09038040069219733,0.03363741953120047,0.13941733974538553,first better
+unet_mild,unet,blur,seg,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.009499136442141624,-0.06735751295336788,0.08290155440414508,inconclusive
+unet_mild,unet,blur,seg,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,5.404328735923208,4.488223079569442,6.3777102322553745,first better
+unet_mild,unet,blur,seg,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.05132628599302156,-0.046190194029820525,0.12036302690442527,inconclusive
+unet_mild,unet,blur,seg,QA_secondary,gea_mid,abc_effect,ins_gain,126,3,0.029624143487246575,0.013032927616405718,0.04983624746756893,first better
+unet_mild,unet,blur,seg,QA_secondary,gea_mid,abc_effect,del_gain,126,3,0.06680718593535916,0.021793535533829272,0.11500562008263336,first better
+unet_mild,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.012549490371341007,0.0005751225555773757,0.023094908684360437,first better
+unet_mild,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.038860103626943004,-0.03626943005181347,0.13212435233160622,inconclusive
+unet_mild,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,19.231174739330406,16.910777952144397,21.691549519589756,first better
+unet_mild,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.1994548839229736,0.1608157530512055,0.24893138940836526,first better
+unet_mild,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,ins_gain,126,3,0.017357906967243816,0.006054941008961387,0.0320328392561466,first better
+unet_mild,unet,blur,seg,desc_gradcam_vs_abc,gradcam,abc,del_gain,126,3,0.02318995026132417,0.011427987878649402,0.03469094230310508,first better
+unet_mild,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.07143088271964138,0.021018610015078258,0.12411954605347532,first better
+unet_mild,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.08721934369602763,0.009499136442141624,0.17875647668393782,first better
+unet_mild,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,0.1578940356880785,-0.4246639154748308,0.523069510401118,inconclusive
+unet_mild,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.10948084997507042,0.03109520126505548,0.21886643078814552,first better
+unet_mild,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,126,3,0.013288134738566378,-0.002802529873907876,0.03355744014735573,first non-inferior
+unet_mild,unet,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,126,3,0.07047871250915465,0.025114233627491604,0.12775614772105304,first better
+unet_mild,unet,blur,cls,QA_primary,gea_mid,abc,auroc,386,3,0.05752412208339118,0.03786357515943492,0.07690835090184445,first better
+unet_mild,unet,blur,cls,QA_primary,gea_mid,abc,pointing,386,3,-0.02158894645941278,-0.07512953367875648,0.03626943005181347,inconclusive
+unet_mild,unet,blur,cls,QA_primary,gea_mid,abc,mass_ratio,386,3,1.7934541235486634,1.5427432730698944,2.0398774702235953,first better
+unet_mild,unet,blur,cls,QA_primary,gea_mid,abc,topk_iou,386,3,0.004542341583629905,-0.012487203324856715,0.021540779861973156,first non-inferior
+unet_mild,unet,blur,cls,QA_primary,gea_mid,abc,ins_gain,150,3,0.0422632184293535,0.025568424642086023,0.06016497272666958,first better
+unet_mild,unet,blur,cls,QA_primary,gea_mid,abc,del_gain,150,3,0.0013585529269443545,-0.03410169432146682,0.03957657137078543,inconclusive
+unet_mild,unet,blur,cls,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.06176009574720999,0.035593284656678464,0.0874194505507529,first better
+unet_mild,unet,blur,cls,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.07253886010362694,0.0025906735751295338,0.14766839378238342,first better
+unet_mild,unet,blur,cls,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,1.8485089741239642,1.6003722942822147,2.109013284632721,first better
+unet_mild,unet,blur,cls,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.02046252086386773,-0.009301023704509295,0.05192012771763915,first non-inferior
+unet_mild,unet,blur,cls,QA_secondary,gea_mid,abc_effect,ins_gain,150,3,0.09715729971726736,0.07975940945992867,0.11468243496368331,first better
+unet_mild,unet,blur,cls,QA_secondary,gea_mid,abc_effect,del_gain,150,3,0.09331490335365136,0.06908162673107451,0.11723967789299784,first better
+unet_mild,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.09118885546189934,0.06747534911177303,0.11372300765594037,first better
+unet_mild,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,-0.04922279792746114,-0.11226252158894647,0.017271157167530225,inconclusive
+unet_mild,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,1.006759448181803,0.8191138176518982,1.188044712862484,first better
+unet_mild,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.05351795587359186,0.026128692868861537,0.08065382191754472,first better
+unet_mild,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,ins_gain,150,3,-0.03515766557719972,-0.05409299603766865,-0.016233847022056602,second better
+unet_mild,unet,blur,cls,desc_gradcam_vs_abc,gradcam,abc,del_gain,150,3,-0.0035586741690834364,-0.04595020847570979,0.036664548016670635,inconclusive
+unet_mild,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.00423597366381881,-0.015194998447535317,0.02565965495196807,first non-inferior
+unet_mild,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.09412780656303972,0.02158894645941278,0.16493955094991364,first better
+unet_mild,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,0.05505485057530075,-0.05973284437943393,0.1784979338128071,inconclusive
+unet_mild,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.015920179280237826,-0.011148692066333012,0.046700715444508635,first non-inferior
+unet_mild,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,150,3,0.05489408128791385,0.03692335359752178,0.07295473890999953,first better
+unet_mild,unet,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,150,3,0.09195635042670701,0.06251171919237823,0.12187709956657555,first better
+unet_mild,unet,mean,seg,QA_primary,gea_mid,abc,auroc,386,3,0.01894951797255596,0.008373690873246372,0.03148665339111923,first better
+unet_mild,unet,mean,seg,QA_primary,gea_mid,abc,pointing,386,3,-0.07772020725388601,-0.17184801381692574,0.038860103626943004,inconclusive
+unet_mild,unet,mean,seg,QA_primary,gea_mid,abc,mass_ratio,386,3,5.24643470023513,4.530777030654923,5.999308286112706,first better
+unet_mild,unet,mean,seg,QA_primary,gea_mid,abc,topk_iou,386,3,-0.05815456398204885,-0.10973072376339073,0.00928317814761924,inconclusive
+unet_mild,unet,mean,seg,QA_primary,gea_mid,abc,ins_gain,126,3,-0.07034306567181986,-0.09137926188558734,-0.04762198750629395,second better
+unet_mild,unet,mean,seg,QA_primary,gea_mid,abc,del_gain,126,3,-0.003150590040065622,-0.026783522593705037,0.02022193240262963,inconclusive
+unet_mild,unet,mean,seg,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.09038040069219733,0.03363741953120047,0.13941733974538553,first better
+unet_mild,unet,mean,seg,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.009499136442141624,-0.06735751295336788,0.08290155440414508,inconclusive
+unet_mild,unet,mean,seg,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,5.404328735923208,4.488223079569442,6.3777102322553745,first better
+unet_mild,unet,mean,seg,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.05132628599302156,-0.046190194029820525,0.12036302690442527,inconclusive
+unet_mild,unet,mean,seg,QA_secondary,gea_mid,abc_effect,ins_gain,126,3,0.046747477498477095,0.007109116738977493,0.08653393753424839,first better
+unet_mild,unet,mean,seg,QA_secondary,gea_mid,abc_effect,del_gain,126,3,0.06998492382151425,0.03553810575903053,0.11042013071728722,first better
+unet_mild,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.012549490371341007,0.0005751225555773757,0.023094908684360437,first better
+unet_mild,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.038860103626943004,-0.03626943005181347,0.13212435233160622,inconclusive
+unet_mild,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,19.231174739330406,16.910777952144397,21.691549519589756,first better
+unet_mild,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.1994548839229736,0.1608157530512055,0.24893138940836526,first better
+unet_mild,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,ins_gain,126,3,0.09054441401173198,0.05492275023152904,0.12357552154778093,first better
+unet_mild,unet,mean,seg,desc_gradcam_vs_abc,gradcam,abc,del_gain,126,3,-0.06828134873556713,-0.09190932369135596,-0.04513773168806757,second better
+unet_mild,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.07143088271964138,0.021018610015078258,0.12411954605347532,first better
+unet_mild,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.08721934369602763,0.009499136442141624,0.17875647668393782,first better
+unet_mild,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,0.1578940356880785,-0.4246639154748308,0.523069510401118,inconclusive
+unet_mild,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.10948084997507042,0.03109520126505548,0.21886643078814552,first better
+unet_mild,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,126,3,0.11709054317029696,0.07670468392303934,0.15699305756993234,first better
+unet_mild,unet,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,126,3,0.07313551386157988,0.028719849900278465,0.11767587480997597,first better
+unet_mild,unet,mean,cls,QA_primary,gea_mid,abc,auroc,386,3,0.05752412208339118,0.03786357515943492,0.07690835090184445,first better
+unet_mild,unet,mean,cls,QA_primary,gea_mid,abc,pointing,386,3,-0.02158894645941278,-0.07512953367875648,0.03626943005181347,inconclusive
+unet_mild,unet,mean,cls,QA_primary,gea_mid,abc,mass_ratio,386,3,1.7934541235486634,1.5427432730698944,2.0398774702235953,first better
+unet_mild,unet,mean,cls,QA_primary,gea_mid,abc,topk_iou,386,3,0.004542341583629905,-0.012487203324856715,0.021540779861973156,first non-inferior
+unet_mild,unet,mean,cls,QA_primary,gea_mid,abc,ins_gain,150,3,-0.04402585400475396,-0.06785018628049229,-0.019058233920898705,second better
+unet_mild,unet,mean,cls,QA_primary,gea_mid,abc,del_gain,150,3,0.0668609360522694,0.038399441182613375,0.09425570151499575,first better
+unet_mild,unet,mean,cls,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.06176009574720999,0.035593284656678464,0.0874194505507529,first better
+unet_mild,unet,mean,cls,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.07253886010362694,0.0025906735751295338,0.14766839378238342,first better
+unet_mild,unet,mean,cls,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,1.8485089741239642,1.6003722942822147,2.109013284632721,first better
+unet_mild,unet,mean,cls,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.02046252086386773,-0.009301023704509295,0.05192012771763915,first non-inferior
+unet_mild,unet,mean,cls,QA_secondary,gea_mid,abc_effect,ins_gain,150,3,-0.05461447749700812,-0.0854076168814467,-0.02601017858274283,second better
+unet_mild,unet,mean,cls,QA_secondary,gea_mid,abc_effect,del_gain,150,3,0.03573862731456757,0.012776733512058866,0.0585204285499122,first better
+unet_mild,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.09118885546189934,0.06747534911177303,0.11372300765594037,first better
+unet_mild,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,-0.04922279792746114,-0.11226252158894647,0.017271157167530225,inconclusive
+unet_mild,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,1.006759448181803,0.8191138176518982,1.188044712862484,first better
+unet_mild,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.05351795587359186,0.026128692868861537,0.08065382191754472,first better
+unet_mild,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,ins_gain,150,3,0.06080602047344049,0.01734612616834542,0.1022858760880513,first better
+unet_mild,unet,mean,cls,desc_gradcam_vs_abc,gradcam,abc,del_gain,150,3,0.11307557059244977,0.07821308847516775,0.14764801073850442,first better
+unet_mild,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.00423597366381881,-0.015194998447535317,0.02565965495196807,first non-inferior
+unet_mild,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.09412780656303972,0.02158894645941278,0.16493955094991364,first better
+unet_mild,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,0.05505485057530075,-0.05973284437943393,0.1784979338128071,inconclusive
+unet_mild,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.015920179280237826,-0.011148692066333012,0.046700715444508635,first non-inferior
+unet_mild,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,150,3,-0.010588623492254158,-0.038598509772370275,0.016685722545410186,inconclusive
+unet_mild,unet,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,150,3,-0.031122308737701835,-0.06091538542384903,-0.003531587510887125,second better
+au_clean,au,blur,seg,QA_primary,gea_mid,abc,auroc,386,3,0.03138684112394941,0.013050671096584827,0.04673172445332918,first better
+au_clean,au,blur,seg,QA_primary,gea_mid,abc,pointing,386,3,-0.1226252158894646,-0.18221070811744386,-0.06217616580310881,second better
+au_clean,au,blur,seg,QA_primary,gea_mid,abc,mass_ratio,386,3,5.4711121257660205,4.619495503399117,6.373658298577701,first better
+au_clean,au,blur,seg,QA_primary,gea_mid,abc,topk_iou,386,3,-0.02610445419483272,-0.05433912679970368,-0.0015127086883446918,second better
+au_clean,au,blur,seg,QA_primary,gea_mid,abc,ins_gain,128,3,0.02921886548089485,0.01807125513150823,0.04185929249700469,first better
+au_clean,au,blur,seg,QA_primary,gea_mid,abc,del_gain,128,3,-0.01190578994768051,-0.04303215519806448,0.018203867081319894,inconclusive
+au_clean,au,blur,seg,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.07583033826147624,0.05511547606742317,0.0956419657867154,first better
+au_clean,au,blur,seg,QA_secondary,gea_mid,abc_effect,pointing,386,3,-0.05872193436960276,-0.13473661485319516,0.015544041450777202,inconclusive
+au_clean,au,blur,seg,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,5.603860276256289,4.857382026686707,6.387054682976251,first better
+au_clean,au,blur,seg,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.051538619084903314,0.030413939799507878,0.07433627295888548,first better
+au_clean,au,blur,seg,QA_secondary,gea_mid,abc_effect,ins_gain,128,3,0.03765246528200805,0.019766527035972106,0.05669478822965173,first better
+au_clean,au,blur,seg,QA_secondary,gea_mid,abc_effect,del_gain,128,3,0.030630764609668404,-9.922790413838866e-05,0.05903941574773244,first non-inferior
+au_clean,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.023314636415686114,0.012925137748819062,0.03244247380248074,first better
+au_clean,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.031088082901554404,-0.010362694300518135,0.07258203799654553,first non-inferior
+au_clean,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,19.294108280800145,16.845825837782147,21.771584594501235,first better
+au_clean,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.21176372785090913,0.18619010895344854,0.23759159936047533,first better
+au_clean,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,ins_gain,128,3,-0.024228672632792343,-0.04843652193764381,0.00012025797041131834,inconclusive
+au_clean,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,del_gain,128,3,0.07077690221679707,0.04254566917540312,0.10128343097846176,first better
+au_clean,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.04444349713752683,0.013960119359052057,0.07673824766825056,first better
+au_clean,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.06390328151986183,-0.007772020725388601,0.16321243523316062,first non-inferior
+au_clean,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,0.13274815049027008,-0.08285880230967983,0.3469084587136156,inconclusive
+au_clean,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.07764307327973603,0.044082962953157265,0.11853856785929072,first better
+au_clean,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,128,3,0.008433599801113207,-0.007565008223173215,0.024772010973538258,first non-inferior
+au_clean,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,128,3,0.042536554557348914,0.020854521215369466,0.06608554439735599,first better
+au_clean,au,blur,cls,QA_primary,gea_mid,abc,auroc,386,3,0.07736096437660125,0.05715784239753262,0.09870087393712937,first better
+au_clean,au,blur,cls,QA_primary,gea_mid,abc,pointing,386,3,0.024179620034542316,-0.08983160621761659,0.12435233160621761,inconclusive
+au_clean,au,blur,cls,QA_primary,gea_mid,abc,mass_ratio,386,3,1.7040341465925821,1.4418878932668424,1.9452242781307336,first better
+au_clean,au,blur,cls,QA_primary,gea_mid,abc,topk_iou,386,3,0.023919927190691664,0.00043226932485592324,0.04981576315787432,first better
+au_clean,au,blur,cls,QA_primary,gea_mid,abc,ins_gain,150,3,0.00975272653831376,-0.0250061128106382,0.04114334492385385,inconclusive
+au_clean,au,blur,cls,QA_primary,gea_mid,abc,del_gain,150,3,-0.04091030466887686,-0.0797923789974302,-0.0011513855941593608,second better
+au_clean,au,blur,cls,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.04654862622491596,0.026594971832816755,0.06788058306259498,first better
+au_clean,au,blur,cls,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.037996545768566495,-0.04145077720207254,0.11919257340241783,inconclusive
+au_clean,au,blur,cls,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,1.592873204206463,1.369501664204886,1.8236121000220948,first better
+au_clean,au,blur,cls,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.0012418788827669096,-0.019596298975421974,0.021495250615758674,first non-inferior
+au_clean,au,blur,cls,QA_secondary,gea_mid,abc_effect,ins_gain,150,3,0.059401441978083724,0.032919126893083274,0.08724549299809664,first better
+au_clean,au,blur,cls,QA_secondary,gea_mid,abc_effect,del_gain,150,3,0.05503631954391797,0.007170843768037028,0.11408736938734844,first better
+au_clean,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.1011334721202028,0.07045128098779772,0.12840080106273077,first better
+au_clean,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.013816925734024179,-0.09674006908462868,0.1070811744386874,inconclusive
+au_clean,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,1.0079499664332374,0.7153083167876059,1.2423791986657489,first better
+au_clean,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.05867224219040786,0.02503462967964434,0.08967868923576741,first better
+au_clean,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,ins_gain,150,3,-0.010522771047221293,-0.04994065217094291,0.030562763830025964,inconclusive
+au_clean,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,del_gain,150,3,0.0018485415933860673,-0.046609239395604365,0.055163404576790816,inconclusive
+au_clean,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,-0.030812338151685315,-0.0445759991851741,-0.0156221113460202,second better
+au_clean,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.013816925734024179,-0.08290155440414508,0.1070811744386874,inconclusive
+au_clean,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,-0.11116094238611925,-0.21797715399225537,-0.004250249625806409,second better
+au_clean,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,-0.022678048307924754,-0.043231237913214544,-0.0013719733139248786,second better
+au_clean,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,150,3,0.049648715439769966,0.017474188518193035,0.0802015066469709,first better
+au_clean,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,150,3,0.09594662421279483,0.052375655483040545,0.1377437626644969,first better
+au_clean,au,mean,seg,QA_primary,gea_mid,abc,auroc,386,3,0.03138684112394941,0.013050671096584827,0.04673172445332918,first better
+au_clean,au,mean,seg,QA_primary,gea_mid,abc,pointing,386,3,-0.1226252158894646,-0.18221070811744386,-0.06217616580310881,second better
+au_clean,au,mean,seg,QA_primary,gea_mid,abc,mass_ratio,386,3,5.4711121257660205,4.619495503399117,6.373658298577701,first better
+au_clean,au,mean,seg,QA_primary,gea_mid,abc,topk_iou,386,3,-0.02610445419483272,-0.05433912679970368,-0.0015127086883446918,second better
+au_clean,au,mean,seg,QA_primary,gea_mid,abc,ins_gain,128,3,-0.050670983764575794,-0.07657435606379294,-0.023797479607067868,second better
+au_clean,au,mean,seg,QA_primary,gea_mid,abc,del_gain,128,3,-0.002099075800894449,-0.017791130305704433,0.015224929376563522,first non-inferior
+au_clean,au,mean,seg,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.07583033826147624,0.05511547606742317,0.0956419657867154,first better
+au_clean,au,mean,seg,QA_secondary,gea_mid,abc_effect,pointing,386,3,-0.05872193436960276,-0.13473661485319516,0.015544041450777202,inconclusive
+au_clean,au,mean,seg,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,5.603860276256289,4.857382026686707,6.387054682976251,first better
+au_clean,au,mean,seg,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.051538619084903314,0.030413939799507878,0.07433627295888548,first better
+au_clean,au,mean,seg,QA_secondary,gea_mid,abc_effect,ins_gain,128,3,0.023825606282722827,-0.000853018364189962,0.048826552790948545,first non-inferior
+au_clean,au,mean,seg,QA_secondary,gea_mid,abc_effect,del_gain,128,3,0.050528102729003876,0.02905793593187507,0.07177210200073508,first better
+au_clean,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.023314636415686114,0.012925137748819062,0.03244247380248074,first better
+au_clean,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.031088082901554404,-0.010362694300518135,0.07258203799654553,first non-inferior
+au_clean,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,19.294108280800145,16.845825837782147,21.771584594501235,first better
+au_clean,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.21176372785090913,0.18619010895344854,0.23759159936047533,first better
+au_clean,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,ins_gain,128,3,-0.1642845124200297,-0.25191146141223725,-0.08636951014559602,second better
+au_clean,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,del_gain,128,3,0.0207308155077044,0.003227066776404782,0.038117120449896895,first better
+au_clean,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.04444349713752683,0.013960119359052057,0.07673824766825056,first better
+au_clean,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.06390328151986183,-0.007772020725388601,0.16321243523316062,first non-inferior
+au_clean,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,0.13274815049027008,-0.08285880230967983,0.3469084587136156,inconclusive
+au_clean,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.07764307327973603,0.044082962953157265,0.11853856785929072,first better
+au_clean,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,128,3,0.07449659004729862,0.04064270564752709,0.1050568575708894,first better
+au_clean,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,128,3,0.05262717852989832,0.036538044324940226,0.07083543240635966,first better
+au_clean,au,mean,cls,QA_primary,gea_mid,abc,auroc,386,3,0.07736096437660125,0.05715784239753262,0.09870087393712937,first better
+au_clean,au,mean,cls,QA_primary,gea_mid,abc,pointing,386,3,0.024179620034542316,-0.08983160621761659,0.12435233160621761,inconclusive
+au_clean,au,mean,cls,QA_primary,gea_mid,abc,mass_ratio,386,3,1.7040341465925821,1.4418878932668424,1.9452242781307336,first better
+au_clean,au,mean,cls,QA_primary,gea_mid,abc,topk_iou,386,3,0.023919927190691664,0.00043226932485592324,0.04981576315787432,first better
+au_clean,au,mean,cls,QA_primary,gea_mid,abc,ins_gain,150,3,-0.07175603999031914,-0.09925420778037773,-0.04187593109678062,second better
+au_clean,au,mean,cls,QA_primary,gea_mid,abc,del_gain,150,3,0.046408649082812996,0.017426677607724234,0.07353675509430467,first better
+au_clean,au,mean,cls,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.04654862622491596,0.026594971832816755,0.06788058306259498,first better
+au_clean,au,mean,cls,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.037996545768566495,-0.04145077720207254,0.11919257340241783,inconclusive
+au_clean,au,mean,cls,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,1.592873204206463,1.369501664204886,1.8236121000220948,first better
+au_clean,au,mean,cls,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.0012418788827669096,-0.019596298975421974,0.021495250615758674,first non-inferior
+au_clean,au,mean,cls,QA_secondary,gea_mid,abc_effect,ins_gain,150,3,-0.07818133660488659,-0.1051454212853892,-0.04989728485937748,second better
+au_clean,au,mean,cls,QA_secondary,gea_mid,abc_effect,del_gain,150,3,0.011665436103940014,-0.021910697991442338,0.04464067457305887,inconclusive
+au_clean,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.1011334721202028,0.07045128098779772,0.12840080106273077,first better
+au_clean,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.013816925734024179,-0.09674006908462868,0.1070811744386874,inconclusive
+au_clean,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,1.0079499664332374,0.7153083167876059,1.2423791986657489,first better
+au_clean,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.05867224219040786,0.02503462967964434,0.08967868923576741,first better
+au_clean,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,ins_gain,150,3,0.08127236106329494,0.03629898700738946,0.1239645439227008,first better
+au_clean,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,del_gain,150,3,0.09723361634959778,0.06422712933727437,0.13129178687868018,first better
+au_clean,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,-0.030812338151685315,-0.0445759991851741,-0.0156221113460202,second better
+au_clean,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.013816925734024179,-0.08290155440414508,0.1070811744386874,inconclusive
+au_clean,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,-0.11116094238611925,-0.21797715399225537,-0.004250249625806409,second better
+au_clean,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,-0.022678048307924754,-0.043231237913214544,-0.0013719733139248786,second better
+au_clean,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,150,3,-0.006425296614567442,-0.027482092994161784,0.012818250711179409,inconclusive
+au_clean,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,150,3,-0.034743212978872985,-0.06144438104021053,-0.007276471404669193,second better
+au_mild,au,blur,seg,QA_primary,gea_mid,abc,auroc,386,3,0.02948638339478853,0.015518975460367195,0.04237020820841918,first better
+au_mild,au,blur,seg,QA_primary,gea_mid,abc,pointing,386,3,-0.07081174438687392,-0.12176165803108809,-0.02072538860103627,second better
+au_mild,au,blur,seg,QA_primary,gea_mid,abc,mass_ratio,386,3,5.407970249721514,4.595905913565972,6.3035995864908045,first better
+au_mild,au,blur,seg,QA_primary,gea_mid,abc,topk_iou,386,3,-0.028964710811017425,-0.07637637242852777,0.019480150760897406,inconclusive
+au_mild,au,blur,seg,QA_primary,gea_mid,abc,ins_gain,123,3,0.017042961466280104,0.003747051415162369,0.028895771228847136,first better
+au_mild,au,blur,seg,QA_primary,gea_mid,abc,del_gain,123,3,-0.009904407166691656,-0.025190327732210478,0.0049444116697442125,inconclusive
+au_mild,au,blur,seg,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.09261945803568966,0.061980514837094366,0.13042116718964852,first better
+au_mild,au,blur,seg,QA_secondary,gea_mid,abc_effect,pointing,386,3,-0.04317789291882556,-0.13212435233160622,0.028518998272884167,inconclusive
+au_mild,au,blur,seg,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,5.722729512928488,5.006942034392616,6.461216596426026,first better
+au_mild,au,blur,seg,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.05210492579612448,-0.004474033673270141,0.09957573545522364,first non-inferior
+au_mild,au,blur,seg,QA_secondary,gea_mid,abc_effect,ins_gain,123,3,0.031455242052310844,0.01622227088707249,0.04843757734066101,first better
+au_mild,au,blur,seg,QA_secondary,gea_mid,abc_effect,del_gain,123,3,0.05477284122167564,0.01585824266757544,0.10517314797504564,first better
+au_mild,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.02132740206550882,0.008253181487281144,0.034397332851433114,first better
+au_mild,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.04404145077720207,0.0069084628670120895,0.08896804835923995,first better
+au_mild,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,19.354248390561725,16.90717197909272,21.781205335773613,first better
+au_mild,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.21373288497526743,0.18548912416470245,0.24323145315808503,first better
+au_mild,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,ins_gain,123,3,0.018645458347429106,0.008286807686090471,0.029320745563846284,first better
+au_mild,au,blur,seg,desc_gradcam_vs_abc,gradcam,abc,del_gain,123,3,0.02226271731703262,0.00822213894907173,0.03960085938000661,first better
+au_mild,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.06313307464090111,0.03172215914379925,0.0954367763558001,first better
+au_mild,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.027633851468048358,-0.04404145077720207,0.09844559585492228,inconclusive
+au_mild,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,0.31475926320697417,0.025963928471332876,0.5361424131312851,first better
+au_mild,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.0810696366071419,0.03929126570556158,0.12640496545689706,first better
+au_mild,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,123,3,0.014412280586030743,-0.0009937388403467493,0.03215430618382401,first non-inferior
+au_mild,au,blur,seg,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,123,3,0.06467724838836729,0.02649325129997521,0.11524296348414768,first better
+au_mild,au,blur,cls,QA_primary,gea_mid,abc,auroc,386,3,0.05305802874670106,0.02711797077867183,0.07808071177987135,first better
+au_mild,au,blur,cls,QA_primary,gea_mid,abc,pointing,386,3,-0.031088082901554404,-0.10189982728842832,0.05267702936096719,inconclusive
+au_mild,au,blur,cls,QA_primary,gea_mid,abc,mass_ratio,386,3,1.5285737066406173,1.3283272848975947,1.7285878235584076,first better
+au_mild,au,blur,cls,QA_primary,gea_mid,abc,topk_iou,386,3,-0.006774844390201078,-0.028774291529070496,0.01589382707027723,inconclusive
+au_mild,au,blur,cls,QA_primary,gea_mid,abc,ins_gain,150,3,0.04071590612332026,0.021046030580997473,0.060049267593357276,first better
+au_mild,au,blur,cls,QA_primary,gea_mid,abc,del_gain,150,3,-0.004763608574867247,-0.027395668419698874,0.018802062610164285,inconclusive
+au_mild,au,blur,cls,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.03423268173736756,0.014745690984890229,0.054276940021885926,first better
+au_mild,au,blur,cls,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.019861830742659757,-0.04404145077720207,0.08635578583765112,inconclusive
+au_mild,au,blur,cls,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,1.4655374832665113,1.2735514071720688,1.6523496305722671,first better
+au_mild,au,blur,cls,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,-0.021889675230340945,-0.041546280480085775,-0.002128763173609636,second better
+au_mild,au,blur,cls,QA_secondary,gea_mid,abc_effect,ins_gain,150,3,0.09126876999934515,0.07303729815615548,0.11024998162024548,first better
+au_mild,au,blur,cls,QA_secondary,gea_mid,abc_effect,del_gain,150,3,0.07817089855670929,0.05520628980464405,0.10129289346664315,first better
+au_mild,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.09442413044323589,0.05359423329561632,0.12949452312817866,first better
+au_mild,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,-0.01468048359240069,-0.10192141623488774,0.06994818652849741,inconclusive
+au_mild,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,1.059436927693842,0.8534499753192972,1.262443446638923,first better
+au_mild,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.05944443600823519,0.003480052338509073,0.10589112583490634,first better
+au_mild,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,ins_gain,150,3,-0.018815875881248043,-0.048591022024552025,0.011776926050583529,inconclusive
+au_mild,au,blur,cls,desc_gradcam_vs_abc,gradcam,abc,del_gain,150,3,0.009170482928554217,-0.030729674347158936,0.04461278737771012,inconclusive
+au_mild,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,-0.018825347009333512,-0.03579669202372642,-0.0014908874191030196,second better
+au_mild,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.05094991364421416,-0.006930051813471501,0.10103626943005181,first non-inferior
+au_mild,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,-0.06303622337410593,-0.13065581710125307,0.0067946833070191455,inconclusive
+au_mild,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,-0.015114830840139867,-0.030185217986625497,-0.001138993082178916,second better
+au_mild,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,150,3,0.050552863876024874,0.029723831017812088,0.07448973024222584,first better
+au_mild,au,blur,cls,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,150,3,0.08293450713157653,0.059601324104600485,0.10946888172709279,first better
+au_mild,au,mean,seg,QA_primary,gea_mid,abc,auroc,386,3,0.02948638339478853,0.015518975460367195,0.04237020820841918,first better
+au_mild,au,mean,seg,QA_primary,gea_mid,abc,pointing,386,3,-0.07081174438687392,-0.12176165803108809,-0.02072538860103627,second better
+au_mild,au,mean,seg,QA_primary,gea_mid,abc,mass_ratio,386,3,5.407970249721514,4.595905913565972,6.3035995864908045,first better
+au_mild,au,mean,seg,QA_primary,gea_mid,abc,topk_iou,386,3,-0.028964710811017425,-0.07637637242852777,0.019480150760897406,inconclusive
+au_mild,au,mean,seg,QA_primary,gea_mid,abc,ins_gain,123,3,-0.06464191610977901,-0.09637522641771289,-0.031034821191131264,second better
+au_mild,au,mean,seg,QA_primary,gea_mid,abc,del_gain,123,3,-0.03133767597922465,-0.05441575236618519,-0.009548899981882289,second better
+au_mild,au,mean,seg,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.09261945803568966,0.061980514837094366,0.13042116718964852,first better
+au_mild,au,mean,seg,QA_secondary,gea_mid,abc_effect,pointing,386,3,-0.04317789291882556,-0.13212435233160622,0.028518998272884167,inconclusive
+au_mild,au,mean,seg,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,5.722729512928488,5.006942034392616,6.461216596426026,first better
+au_mild,au,mean,seg,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,0.05210492579612448,-0.004474033673270141,0.09957573545522364,first non-inferior
+au_mild,au,mean,seg,QA_secondary,gea_mid,abc_effect,ins_gain,123,3,0.027752292996176535,-0.015295728854835036,0.07379320319590527,first non-inferior
+au_mild,au,mean,seg,QA_secondary,gea_mid,abc_effect,del_gain,123,3,0.03936856228928902,0.0021890931646655113,0.08281875264005568,first better
+au_mild,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.02132740206550882,0.008253181487281144,0.034397332851433114,first better
+au_mild,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,0.04404145077720207,0.0069084628670120895,0.08896804835923995,first better
+au_mild,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,19.354248390561725,16.90717197909272,21.781205335773613,first better
+au_mild,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.21373288497526743,0.18548912416470245,0.24323145315808503,first better
+au_mild,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,ins_gain,123,3,0.11218292908213003,0.08107912215760084,0.14906686066490846,first better
+au_mild,au,mean,seg,desc_gradcam_vs_abc,gradcam,abc,del_gain,123,3,-0.07519357633299945,-0.10428224675947936,-0.04862985617650275,second better
+au_mild,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,0.06313307464090111,0.03172215914379925,0.0954367763558001,first better
+au_mild,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.027633851468048358,-0.04404145077720207,0.09844559585492228,inconclusive
+au_mild,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,0.31475926320697417,0.025963928471332876,0.5361424131312851,first better
+au_mild,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,0.0810696366071419,0.03929126570556158,0.12640496545689706,first better
+au_mild,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,123,3,0.09239420910595555,0.0619307125476883,0.12195781292469518,first better
+au_mild,au,mean,seg,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,123,3,0.07070623826851366,0.040076633810058125,0.10465452053349433,first better
+au_mild,au,mean,cls,QA_primary,gea_mid,abc,auroc,386,3,0.05305802874670106,0.02711797077867183,0.07808071177987135,first better
+au_mild,au,mean,cls,QA_primary,gea_mid,abc,pointing,386,3,-0.031088082901554404,-0.10189982728842832,0.05267702936096719,inconclusive
+au_mild,au,mean,cls,QA_primary,gea_mid,abc,mass_ratio,386,3,1.5285737066406173,1.3283272848975947,1.7285878235584076,first better
+au_mild,au,mean,cls,QA_primary,gea_mid,abc,topk_iou,386,3,-0.006774844390201078,-0.028774291529070496,0.01589382707027723,inconclusive
+au_mild,au,mean,cls,QA_primary,gea_mid,abc,ins_gain,150,3,-0.06112248765097724,-0.09286055454715259,-0.03288462078695496,second better
+au_mild,au,mean,cls,QA_primary,gea_mid,abc,del_gain,150,3,0.04310926576455433,0.022613523687960362,0.06639432169290051,first better
+au_mild,au,mean,cls,QA_secondary,gea_mid,abc_effect,auroc,386,3,0.03423268173736756,0.014745690984890229,0.054276940021885926,first better
+au_mild,au,mean,cls,QA_secondary,gea_mid,abc_effect,pointing,386,3,0.019861830742659757,-0.04404145077720207,0.08635578583765112,inconclusive
+au_mild,au,mean,cls,QA_secondary,gea_mid,abc_effect,mass_ratio,386,3,1.4655374832665113,1.2735514071720688,1.6523496305722671,first better
+au_mild,au,mean,cls,QA_secondary,gea_mid,abc_effect,topk_iou,386,3,-0.021889675230340945,-0.041546280480085775,-0.002128763173609636,second better
+au_mild,au,mean,cls,QA_secondary,gea_mid,abc_effect,ins_gain,150,3,-0.0599176569779714,-0.08783225250057876,-0.033969235650574206,second better
+au_mild,au,mean,cls,QA_secondary,gea_mid,abc_effect,del_gain,150,3,0.016965973741478388,-0.00821003564633429,0.04649849809085329,first non-inferior
+au_mild,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,auroc,386,3,0.09442413044323589,0.05359423329561632,0.12949452312817866,first better
+au_mild,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,pointing,386,3,-0.01468048359240069,-0.10192141623488774,0.06994818652849741,inconclusive
+au_mild,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,mass_ratio,386,3,1.059436927693842,0.8534499753192972,1.262443446638923,first better
+au_mild,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,topk_iou,386,3,0.05944443600823519,0.003480052338509073,0.10589112583490634,first better
+au_mild,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,ins_gain,150,3,0.04127168218294779,0.00795424603877796,0.07343910790690117,first better
+au_mild,au,mean,cls,desc_gradcam_vs_abc,gradcam,abc,del_gain,150,3,0.09472268034186627,0.05752899519188536,0.1338505184539697,first better
+au_mild,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,auroc,386,3,-0.018825347009333512,-0.03579669202372642,-0.0014908874191030196,second better
+au_mild,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,pointing,386,3,0.05094991364421416,-0.006930051813471501,0.10103626943005181,first non-inferior
+au_mild,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,mass_ratio,386,3,-0.06303622337410593,-0.13065581710125307,0.0067946833070191455,inconclusive
+au_mild,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,topk_iou,386,3,-0.015114830840139867,-0.030185217986625497,-0.001138993082178916,second better
+au_mild,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,ins_gain,150,3,0.001204830673005843,-0.019463190753633782,0.0225199676207784,first non-inferior
+au_mild,au,mean,cls,desc_abc_vs_abc_effect,abc,abc_effect,del_gain,150,3,-0.026143292023075946,-0.053241974327299324,0.001775888814073473,inconclusive

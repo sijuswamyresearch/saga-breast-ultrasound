@@ -1,0 +1,5 @@
+set,runs_localization,runs_faithfulness,runs_channel_agree,runs_map_agree,expected
+unet_clean,15,15,15,15,15
+unet_mild,15,15,15,15,15
+au_clean,15,15,15,15,15
+au_mild,15,15,15,15,15

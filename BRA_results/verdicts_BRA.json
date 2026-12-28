@@ -1,0 +1,146 @@
+{
+ "C1": {
+  "rule": "SAGA minus FReLU: equivalent in >=3 of 4 cells and better in none",
+  "n_cells": 4,
+  "n_equivalent": 4,
+  "n_better": 0,
+  "n_worse": 0,
+  "verdict": "replicated"
+ },
+ "C2_saga": {
+  "rule": "saga minus ReLU: supported if better in >=2 cells and worse in none; not supported if point estimate <=0 in >=2 cells; else partly",
+  "n_cells": 4,
+  "n_better": 3,
+  "n_worse": 0,
+  "n_point_le_0": 0,
+  "verdict": "supported"
+ },
+ "C2_frelu": {
+  "rule": "frelu minus ReLU: supported if better in >=2 cells and worse in none; not supported if point estimate <=0 in >=2 cells; else partly",
+  "n_cells": 4,
+  "n_better": 3,
+  "n_worse": 0,
+  "n_point_le_0": 0,
+  "verdict": "supported"
+ },
+ "C3": {
+  "rule": "SAGA minus SAGA-k1 better in >=3 of 4 cells",
+  "n_cells": 4,
+  "n_better": 4,
+  "verdict": "supported"
+ },
+ "C5_S4": {
+  "unet_clean": {
+   "n": 12,
+   "n_beaten": 11,
+   "verdict": "not replicated",
+   "failed": [
+    {
+     "task": "cls",
+     "control": "sobel",
+     "measure": "ins_auc"
+    }
+   ]
+  },
+  "unet_mild": {
+   "n": 12,
+   "n_beaten": 12,
+   "verdict": "replicated",
+   "failed": []
+  },
+  "au_clean": {
+   "n": 12,
+   "n_beaten": 11,
+   "verdict": "not replicated",
+   "failed": [
+    {
+     "task": "cls",
+     "control": "sobel",
+     "measure": "ins_auc"
+    }
+   ]
+  },
+  "au_mild": {
+   "n": 12,
+   "n_beaten": 12,
+   "verdict": "replicated",
+   "failed": []
+  }
+ },
+ "C5_S5": {
+  "unet_clean": {
+   "seg_final_step_spearman": 0.07042556856370842,
+   "verdict": "replicated",
+   "cls": 0.21463593979844714
+  },
+  "unet_mild": {
+   "seg_final_step_spearman": 0.09204620795531403,
+   "verdict": "replicated",
+   "cls": 0.21443244910074605
+  },
+  "au_clean": {
+   "seg_final_step_spearman": 0.15848690873632829,
+   "verdict": "replicated",
+   "cls": 0.256169703685575
+  },
+  "au_mild": {
+   "seg_final_step_spearman": 0.18933058850881127,
+   "verdict": "replicated",
+   "cls": 0.2859353508800268
+  }
+ },
+ "C4": {
+  "au_clean": {
+   "n_layers": 8,
+   "n_ok": 7,
+   "failed": [
+    {
+     "layer": "up4.conv.act2",
+     "mean": 0.7564836303393047,
+     "sd": 0.2961953709522883,
+     "ok": false
+    }
+   ],
+   "verdict": "not replicated"
+  },
+  "au_mild": {
+   "n_layers": 8,
+   "n_ok": 7,
+   "failed": [
+    {
+     "layer": "up4.conv.act2",
+     "mean": 0.7543469826380412,
+     "sd": 0.29858921070893607,
+     "ok": false
+    }
+   ],
+   "verdict": "not replicated"
+  },
+  "unet_clean": {
+   "n_layers": 8,
+   "n_ok": 7,
+   "failed": [
+    {
+     "layer": "up4.conv.act2",
+     "mean": 0.7723732908566793,
+     "sd": 0.2856385072072347,
+     "ok": false
+    }
+   ],
+   "verdict": "not replicated"
+  },
+  "unet_mild": {
+   "n_layers": 8,
+   "n_ok": 7,
+   "failed": [
+    {
+     "layer": "up4.conv.act2",
+     "mean": 0.7820656021436055,
+     "sd": 0.27557715475559236,
+     "ok": false
+    }
+   ],
+   "verdict": "not replicated"
+  }
+ }
+}

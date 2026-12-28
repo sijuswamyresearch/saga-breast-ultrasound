@@ -1,0 +1,9 @@
+cell,runs,expected
+busi_unet_clean,15,15
+busi_unet_mild,15,15
+busi_au_clean,15,15
+busi_au_mild,15,15
+bra_unet_clean,15,15
+bra_unet_mild,15,15
+bra_au_clean,15,15
+bra_au_mild,15,15

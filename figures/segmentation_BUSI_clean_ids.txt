@@ -1,0 +1,7 @@
+row	id	class	selection	dice_relu	dice_frelu	dice_saga	dice_saga_k1
+1	benign_id_107	1	fixed	0.527	0.954	0.940	0.923	stored:0.527,0.954,0.940,0.923
+2	benign_id_408	1	fixed	0.326	0.249	0.639	0.277	stored:0.326,0.249,0.639,0.277
+3	malignant_id_45	2	fixed	0.356	0.465	0.428	0.445	stored:0.356,0.465,0.428,0.445
+4	malignant_id_122	2	fixed	0.925	0.937	0.915	0.931	stored:0.925,0.937,0.915,0.931
+5	malignant_id_20	2	largest loss of SAGA against ReLU	0.771	0.774	0.536	0.569	stored:0.771,0.774,0.536,0.569
+6	benign_id_104	1	largest gain of SAGA against ReLU	0.179	0.960	0.936	0.278	stored:0.179,0.960,0.936,0.279

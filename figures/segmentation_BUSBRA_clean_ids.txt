@@ -1,0 +1,7 @@
+row	id	class	selection	dice_relu	dice_frelu	dice_saga	dice_saga_k1
+1	benign_bus_0347-s	1	fixed	0.954	0.947	0.962	0.959	stored:0.954,0.947,0.962,0.959
+2	benign_bus_0378-r	1	fixed	0.918	0.946	0.953	0.932	stored:0.918,0.946,0.953,0.932
+3	malignant_bus_0012-r	2	fixed	0.902	0.886	0.899	0.881	stored:0.902,0.886,0.899,0.881
+4	malignant_bus_0624-r	2	fixed	0.940	0.943	0.926	0.949	stored:0.940,0.943,0.926,0.949
+5	benign_bus_0870-r	1	largest loss of SAGA against ReLU	0.881	0.909	0.101	0.000	stored:0.881,0.909,0.101,0.000
+6	benign_bus_1047-r	1	largest gain of SAGA against ReLU	0.130	0.558	0.614	0.495	stored:0.130,0.557,0.615,0.494

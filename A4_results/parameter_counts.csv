@@ -1,0 +1,17 @@
+regime,arm,n_params
+clean,au_relu,8226736
+clean,au_frelu,8261936
+clean,au_saga,9170352
+clean,au_saga_k1,9144752
+clean,relu,8095684
+clean,frelu,8130884
+clean,saga,9039300
+clean,saga_k1,9013700
+mild,au_relu,8226736
+mild,au_frelu,8261936
+mild,au_saga,9170352
+mild,au_saga_k1,9144752
+mild,relu,8095684
+mild,frelu,8130884
+mild,saga,9039300
+mild,saga_k1,9013700

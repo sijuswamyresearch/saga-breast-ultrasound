@@ -1,0 +1,9 @@
+arch,arm,n_params
+unet,relu,8095684
+unet,frelu,8130884
+unet,saga,9039300
+unet,saga_k1,9013700
+au,au_relu,8226736
+au,au_frelu,8261936
+au,au_saga,9170352
+au,au_saga_k1,9144752

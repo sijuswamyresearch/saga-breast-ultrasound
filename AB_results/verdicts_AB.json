@@ -1,0 +1,170 @@
+{
+ "QA_primary_blur": {
+  "by_architecture": {
+   "unet": {
+    "n": 24,
+    "counts": {
+     "first better": 12,
+     "inconclusive": 10,
+     "second better": 1,
+     "first non-inferior": 1
+    },
+    "share_better_or_noninferior": 0.5416666666666666,
+    "meets_80_percent": false
+   },
+   "au": {
+    "n": 24,
+    "counts": {
+     "first better": 12,
+     "inconclusive": 8,
+     "second better": 4
+    },
+    "share_better_or_noninferior": 0.5,
+    "meets_80_percent": false
+   }
+  },
+  "verdict": "not supported",
+  "rule": "GEA-mid first better or non-inferior in at least 80 percent of 24 comparisons per architecture",
+  "verdict_status": "pre-specified verdict"
+ },
+ "QA_primary_mean": {
+  "by_architecture": {
+   "unet": {
+    "n": 24,
+    "counts": {
+     "first better": 10,
+     "inconclusive": 8,
+     "second better": 5,
+     "first non-inferior": 1
+    },
+    "share_better_or_noninferior": 0.4583333333333333,
+    "meets_80_percent": false
+   },
+   "au": {
+    "n": 24,
+    "counts": {
+     "first better": 11,
+     "second better": 8,
+     "inconclusive": 4,
+     "first non-inferior": 1
+    },
+    "share_better_or_noninferior": 0.5,
+    "meets_80_percent": false
+   }
+  },
+  "verdict": "not supported",
+  "rule": "GEA-mid first better or non-inferior in at least 80 percent of 24 comparisons per architecture",
+  "verdict_status": "secondary, reported with counts"
+ },
+ "QA_secondary_blur": {
+  "by_architecture": {
+   "unet": {
+    "n": 24,
+    "counts": {
+     "first better": 18,
+     "inconclusive": 5,
+     "first non-inferior": 1
+    },
+    "share_better_or_noninferior": 0.7916666666666666,
+    "meets_80_percent": false
+   },
+   "au": {
+    "n": 24,
+    "counts": {
+     "first better": 16,
+     "inconclusive": 4,
+     "first non-inferior": 3,
+     "second better": 1
+    },
+    "share_better_or_noninferior": 0.7916666666666666,
+    "meets_80_percent": false
+   }
+  },
+  "verdict": "not supported",
+  "rule": "GEA-mid first better or non-inferior in at least 80 percent of 24 comparisons per architecture",
+  "verdict_status": "secondary, reported with counts"
+ },
+ "QA_secondary_mean": {
+  "by_architecture": {
+   "unet": {
+    "n": 24,
+    "counts": {
+     "first better": 15,
+     "inconclusive": 5,
+     "second better": 2,
+     "first non-inferior": 2
+    },
+    "share_better_or_noninferior": 0.7083333333333334,
+    "meets_80_percent": false
+   },
+   "au": {
+    "n": 24,
+    "counts": {
+     "first better": 11,
+     "inconclusive": 5,
+     "first non-inferior": 5,
+     "second better": 3
+    },
+    "share_better_or_noninferior": 0.6666666666666666,
+    "meets_80_percent": false
+   }
+  },
+  "verdict": "not supported",
+  "rule": "GEA-mid first better or non-inferior in at least 80 percent of 24 comparisons per architecture",
+  "verdict_status": "secondary, reported with counts"
+ },
+ "desc_gradcam_vs_abc_blur": {
+  "unet": {
+   "first better": 14,
+   "inconclusive": 7,
+   "first non-inferior": 2,
+   "second better": 1
+  },
+  "au": {
+   "first better": 16,
+   "inconclusive": 7,
+   "first non-inferior": 1
+  }
+ },
+ "desc_gradcam_vs_abc_mean": {
+  "unet": {
+   "first better": 16,
+   "first non-inferior": 3,
+   "inconclusive": 3,
+   "second better": 2
+  },
+  "au": {
+   "first better": 19,
+   "second better": 2,
+   "inconclusive": 2,
+   "first non-inferior": 1
+  }
+ },
+ "desc_abc_vs_abc_effect_blur": {
+  "unet": {
+   "first better": 15,
+   "inconclusive": 5,
+   "first non-inferior": 4
+  },
+  "au": {
+   "first better": 11,
+   "second better": 5,
+   "first non-inferior": 4,
+   "inconclusive": 4
+  }
+ },
+ "desc_abc_vs_abc_effect_mean": {
+  "unet": {
+   "first better": 12,
+   "inconclusive": 7,
+   "first non-inferior": 3,
+   "second better": 2
+  },
+  "au": {
+   "first better": 9,
+   "inconclusive": 6,
+   "second better": 6,
+   "first non-inferior": 3
+  }
+ }
+}

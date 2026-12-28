@@ -1,0 +1,146 @@
+{
+ "device": "cuda",
+ "mock": false,
+ "G1": {
+  "unet_clean": {
+   "max_abs_diff": 0.014001476615236097,
+   "n_values": 48,
+   "missing": 0,
+   "ok": false
+  },
+  "unet_mild": {
+   "max_abs_diff": 0.0016216399469617393,
+   "n_values": 48,
+   "missing": 0,
+   "ok": false
+  },
+  "au_clean": {
+   "max_abs_diff": 0.00030872536169909703,
+   "n_values": 48,
+   "missing": 0,
+   "ok": false
+  },
+  "au_mild": {
+   "max_abs_diff": 1.118291194546206e-05,
+   "n_values": 48,
+   "missing": 0,
+   "ok": true
+  }
+ },
+ "G2": {
+  "unet_clean": {
+   "max_diff_effect_vs_A45": 0.0,
+   "max_diff_zero_vs_manual": 0.0,
+   "empty_ablation_max_diff": 0.0,
+   "n_layers": 4,
+   "ok": true
+  },
+  "unet_mild": {
+   "max_diff_effect_vs_A45": 0.0,
+   "max_diff_zero_vs_manual": 0.0,
+   "empty_ablation_max_diff": 0.0,
+   "n_layers": 4,
+   "ok": true
+  },
+  "au_clean": {
+   "max_diff_effect_vs_A45": 0.0,
+   "max_diff_zero_vs_manual": 0.0,
+   "empty_ablation_max_diff": 0.0,
+   "n_layers": 4,
+   "ok": true
+  },
+  "au_mild": {
+   "max_diff_effect_vs_A45": 0.0,
+   "max_diff_zero_vs_manual": 0.0,
+   "empty_ablation_max_diff": 0.0,
+   "n_layers": 4,
+   "ok": true
+  }
+ },
+ "G3": {
+  "unet_clean": {
+   "max_diff_chunk1_vs_64": 8.015625,
+   "score_scale": 74360.59375,
+   "relative_diff": 0.00010779398866755283,
+   "max_diff_repeat": 0.0,
+   "ok": true
+  },
+  "unet_mild": {
+   "max_diff_chunk1_vs_64": 14.890625,
+   "score_scale": 106135.53125,
+   "relative_diff": 0.00014029820951218916,
+   "max_diff_repeat": 0.0,
+   "ok": true
+  },
+  "au_clean": {
+   "max_diff_chunk1_vs_64": 8.08984375,
+   "score_scale": 56573.046875,
+   "relative_diff": 0.00014299819784984843,
+   "max_diff_repeat": 0.0,
+   "ok": true
+  },
+  "au_mild": {
+   "max_diff_chunk1_vs_64": 4.15625,
+   "score_scale": 75409.0546875,
+   "relative_diff": 5.5116060229421635e-05,
+   "max_diff_repeat": 0.0,
+   "ok": true
+  }
+ },
+ "G4": {
+  "unet_clean": {
+   "n_images": 20,
+   "share_nonconstant": {
+    "abc": 1.0,
+    "abc_effect": 1.0
+   },
+   "ok": true
+  },
+  "unet_mild": {
+   "n_images": 20,
+   "share_nonconstant": {
+    "abc": 1.0,
+    "abc_effect": 1.0
+   },
+   "ok": true
+  },
+  "au_clean": {
+   "n_images": 20,
+   "share_nonconstant": {
+    "abc": 1.0,
+    "abc_effect": 1.0
+   },
+   "ok": true
+  },
+  "au_mild": {
+   "n_images": 20,
+   "share_nonconstant": {
+    "abc": 1.0,
+    "abc_effect": 1.0
+   },
+   "ok": true
+  }
+ },
+ "G5": {
+  "unet_clean": {
+   "sec_per_image": 4.055942755479079,
+   "images_per_run": 81,
+   "hours_for_30_runs": 2.7377613599483785
+  },
+  "au_clean": {
+   "sec_per_image": 4.39354131771968,
+   "images_per_run": 81,
+   "hours_for_30_runs": 2.965640389460784
+  },
+  "projected_total_gpu_hours": 5.703401749409163,
+  "threshold_hours": 30,
+  "loc_limit": 0,
+  "reduction_rule_applicable": false,
+  "ok": true
+ },
+ "smoke_write_path": {
+  "ok": false,
+  "error": "FileNotFoundError(2, 'No such file or directory')"
+ },
+ "all_passed": false
+}

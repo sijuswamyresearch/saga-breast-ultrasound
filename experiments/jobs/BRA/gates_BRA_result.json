@@ -1,0 +1,134 @@
+{
+ "G1": {
+  "md5_zip": "94395b21049c12fd8973554ac93f1977",
+  "md5_expected": "94395b21049c12fd8973554ac93f1977",
+  "n_images": 1875,
+  "n_benign": 1268,
+  "n_malignant": 607,
+  "n_normal": 0,
+  "n_patients": 1064,
+  "n_empty_masks": 0,
+  "folds_csv_rows": 1875,
+  "ids_equal_folds_csv": true,
+  "n_devices": {
+   "GE Logiq 5": 809,
+   "GE Logiq 7": 902,
+   "Toshiba Aplio 300": 139,
+   "U-Systems": 25
+  },
+  "pass": true
+ },
+ "G2": {
+  "folds": [
+   {
+    "fold": 0,
+    "n_train": 1199,
+    "n_val": 300,
+    "n_test": 376,
+    "val_malignant": 97,
+    "test_malignant": 122,
+    "patients_disjoint": true,
+    "test_equals_official_fold": true,
+    "pass_": true
+   },
+   {
+    "fold": 1,
+    "n_train": 1192,
+    "n_val": 298,
+    "n_test": 385,
+    "val_malignant": 96,
+    "test_malignant": 125,
+    "patients_disjoint": true,
+    "test_equals_official_fold": true,
+    "pass_": true
+   },
+   {
+    "fold": 2,
+    "n_train": 1207,
+    "n_val": 302,
+    "n_test": 366,
+    "val_malignant": 98,
+    "test_malignant": 120,
+    "patients_disjoint": true,
+    "test_equals_official_fold": true,
+    "pass_": true
+   },
+   {
+    "fold": 3,
+    "n_train": 1208,
+    "n_val": 302,
+    "n_test": 365,
+    "val_malignant": 98,
+    "test_malignant": 119,
+    "patients_disjoint": true,
+    "test_equals_official_fold": true,
+    "pass_": true
+   },
+   {
+    "fold": 4,
+    "n_train": 1193,
+    "n_val": 299,
+    "n_test": 383,
+    "val_malignant": 98,
+    "test_malignant": 121,
+    "patients_disjoint": true,
+    "test_equals_official_fold": true,
+    "pass_": true
+   }
+  ],
+  "pass": true
+ },
+ "G3": {
+  "n_bra": 1875,
+  "n_busi": 450,
+  "min_hamming": 63,
+  "pairs_le_8": 0,
+  "pass": true
+ },
+ "G4": {
+  "config_same_as_A4": {
+   "LR": true,
+   "EPOCHS": true,
+   "SEEDS": true,
+   "REGS": true,
+   "SAGA_BACKEND": true
+  },
+  "unchanged_files_identical_to_code_A4": {
+   "models.py": true,
+   "evaluate.py": true,
+   "gates.py": true,
+   "interp.py": true,
+   "saga_backend.py": true
+  },
+  "patched_files_differ": {
+   "data.py": true,
+   "train.py": true,
+   "metrics.py": true
+  },
+  "regression_BUSI_splits_identical": true,
+  "regression_metrics_all_classes_identical": true,
+  "two_class_metrics_finite_and_mean_of_present": true,
+  "all_eight_arms_build": {
+   "relu": 664660,
+   "frelu": 675572,
+   "saga": 763860,
+   "saga_k1": 755924,
+   "au_relu": 672952,
+   "au_frelu": 683864,
+   "au_saga": 772152,
+   "au_saga_k1": 764216
+  },
+  "file_sha256_16": {
+   "data.py": "22d5286b13556032",
+   "train.py": "e7fd63abe2179706",
+   "metrics.py": "cc94b78af7cb73dc",
+   "models.py": "cc0105ca3ed1739b",
+   "evaluate.py": "72b9350a94fe4434",
+   "gates.py": "ee256b6dc49b6079",
+   "interp.py": "241e8361786e7301",
+   "saga_backend.py": "7f05511f352b2e69"
+  },
+  "pass": true
+ },
+ "ALL_PASS": true
+}

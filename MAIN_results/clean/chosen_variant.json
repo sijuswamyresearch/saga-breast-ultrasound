@@ -1,0 +1,48 @@
+{
+ "rule": "argmax over candidates of mean_task(mean_run(ins_auc - del_auc)) on validation images, baseline=blur",
+ "candidates": [
+  "gea",
+  "gea_shallow",
+  "gea_mid",
+  "gea_deep",
+  "effect",
+  "gate_max"
+ ],
+ "chosen": "gea_mid",
+ "scores": {
+  "effect": 0.29898768700369116,
+  "gate_max": 0.32061718709220866,
+  "gea": 0.3380159845815931,
+  "gea_deep": 0.26399828981843193,
+  "gea_mid": 0.38506287957345087,
+  "gea_shallow": 0.384874058798359
+ },
+ "per_task": {
+  "effect": {
+   "cls": 0.24018287941813468,
+   "seg": 0.3577924945892476
+  },
+  "gate_max": {
+   "cls": 0.267984797457854,
+   "seg": 0.37324957672656334
+  },
+  "gea": {
+   "cls": 0.25637477232764166,
+   "seg": 0.41965719683554453
+  },
+  "gea_deep": {
+   "cls": 0.13274543021288182,
+   "seg": 0.39525114942398204
+  },
+  "gea_mid": {
+   "cls": 0.3521676484309137,
+   "seg": 0.417958110715988
+  },
+  "gea_shallow": {
+   "cls": 0.35248077374365594,
+   "seg": 0.41726734385306213
+  }
+ },
+ "n_runs": 15,
+ "n_images_rows": 10176
+}

@@ -1,0 +1,11 @@
+dataset,tag,n_runs
+busi,frelu,15
+busi,gelu,3
+busi,mish,3
+busi,prelu,3
+busi,relu,15
+busi,relu_se,3
+busi,saga,15
+busi,saga_glimage,3
+busi,saga_glmask,3
+busi,silu,3
