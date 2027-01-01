@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these result files, please cite this archive."
+type: software
+title: "An empirical study of spatial activation functions for breast ultrasound segmentation: code and result files"
+authors:
+  - family-names: "K S"
+    given-names: "Siju"
+  - family-names: "Venugopal"
+    given-names: "Vipin"
+version: "1.0.1"
+license: MIT
+repository-code: "https://github.com/sijuswamyresearch/saga-breast-ultrasound"
